@@ -7,6 +7,7 @@ url: "https://www.sjoerdlangkemper.nl"
 # github_username:  Sjord
 future: false
 email: sjoerd-2026&#064;&#108;inuxonl&#121;&#046;&#110;l
+timezone: Europe/Amsterdam
 
 # Build settings
 markdown: kramdown
